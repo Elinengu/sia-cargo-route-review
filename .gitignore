@@ -1,0 +1,24 @@
+.venv/
+.cache/
+.ruff_cache/
+__pycache__/
+*.pyc
+.DS_Store
+tmp/
+artifacts/
+spark-warehouse/
+
+# Downloaded data and generated reports
+/data/raw/
+/reports/tables/*
+!/reports/tables/eligibility.csv
+/output/
+
+# Keep only the six plots shown in the README
+/reports/charts/*
+!/reports/charts/summary.png
+!/reports/charts/jfk-fra.png
+!/reports/charts/anc-hkg.png
+!/reports/charts/lax-nrt.png
+!/reports/charts/sfo-sin.png
+!/reports/charts/sq-service.png
